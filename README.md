@@ -1,2 +1,2 @@
 # reto05
-Se crear esta repositorio para custiones academicas y de evaluacion 
+Se crear esta repositorio para cuestiones academicas y de evaluacion 

@@ -98,7 +98,7 @@ body {
 }
 
 button {
-  background: var(--accent);
+  background: #10b981;
   color: white;
   border: none;
   border-radius: 999px;
@@ -109,7 +109,7 @@ button {
 }
 
 button:hover {
-  background: #2563eb;
+  background: #059669;
 }
 
 .message {
